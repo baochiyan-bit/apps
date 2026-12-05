@@ -31,5 +31,6 @@
 - [App Store (US)](https://apps.apple.com/us/app/id6825825230)
 - [サポート・よくある質問](https://weartap.app/support)
 - [Support (English)](https://weartap.app/support_en)
+- [How to track your aligner wear time (English guide)](https://weartap.app/aligner-wear-time)
 - [プライバシーポリシー](https://weartap.app/privacy)
 - [X @weartap](https://x.com/weartap)
